@@ -4,7 +4,6 @@ A personal AI assistant for the desktop (Windows, macOS, Linux): live voice conv
 long-term memory, task and reminder tools, screen and camera understanding, web search, plugins and
 approval-based computer control.
 
-> Krishna AI is adapted from **Mark 58 — JARVIS** by FatihMakes, used under
 > [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (non-commercial use only).
 > See [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE).
 
