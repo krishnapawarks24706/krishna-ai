@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krishna AI — Personal AI System</title>
+<meta name="description" content="Krishna AI is a voice-first desktop AI assistant with memory, reminders, screen understanding and approval-based control.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.page{background-color:#020b12;background-image:linear-gradient(#0a2a3a33 1px,transparent 1px),linear-gradient(90deg,#0a2a3a33 1px,transparent 1px);background-size:48px 48px;color:#d5ecf7;font-family:Rajdhani,system-ui,sans-serif;font-size:18px;line-height:1.5;overflow:hidden}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+h1,h2{margin:0;line-height:1.05;letter-spacing:.03em;text-transform:uppercase}
+p{margin:0;color:#8fb8cc}
+.mono{font-family:'Share Tech Mono',monospace}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid #0e4a63}
+.logo{font-size:30px;font-weight:600;letter-spacing:.28em}
+.logo small{display:block;font-size:12px;letter-spacing:.2em;color:#19b8e8;font-weight:500}
+.status{border:1px solid #f0a030;color:#f0a030;padding:6px 22px;letter-spacing:.3em;font-weight:700;font-size:16px}
+.nav{display:flex;gap:22px;flex-wrap:wrap}
+.nav a{color:#8fd8f0;text-decoration:none;letter-spacing:.14em;font-size:15px;font-weight:600}
+.nav a:hover{color:#fff}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;align-items:center;padding:64px 0 80px}
+h1{font-size:clamp(40px,6vw,72px);font-weight:700}
+h1 em{font-style:normal;color:#f0a030}
+.btn{display:inline-block;padding:14px 30px;text-decoration:none;font-weight:700;letter-spacing:.18em;font-size:16px}
+.b1{background:#19b8e8;color:#02141d}
+.b1:hover{background:#6fdcff}
+.b2{border:1px solid #19b8e8;color:#8fe4ff}
+.b2:hover{background:#0a2f40}
+.panel{position:relative;border:1px solid #0e4a63;background:#041520e6;padding:26px 24px}
+.panel::before{content:"";position:absolute;left:-1px;top:-1px;width:16px;height:16px;border-left:2px solid #19c8f0;border-top:2px solid #19c8f0}
+.panel::after{content:"";position:absolute;right:-1px;bottom:-1px;width:16px;height:16px;border-right:2px solid #f0a030;border-bottom:2px solid #f0a030}
+.tag{display:inline-flex;align-items:stretch;margin:-26px 0 14px -24px;font-weight:700;letter-spacing:.14em;font-size:15px}
+.tag{background:#19c8f0;color:#02141d;padding:0 12px;line-height:26px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.tag span{margin-left:12px}
+.shot{width:100%;display:block;height:auto}
+section{padding:64px 0}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:12px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;margin-top:44px}
+.dots{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px;font-size:14px;letter-spacing:.14em;color:#8fd8f0}
+.dots i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2cff9a;margin-right:8px}
+pre{margin:0;color:#8fe4ff;font-size:16px;overflow-x:auto;font-family:'Share Tech Mono',monospace}
+footer{border-top:1px solid #0e4a63;padding:32px 0 44px;font-size:15px}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="wrap">
+<div class="top"><div class="logo">KRISHNA<small>PERSONAL AI SYSTEM</small></div><div class="status">ONLINE</div>
+<div class="nav"><a href="#features">FEATURES</a><a href="#how">HOW IT WORKS</a><a href="#setup">SETUP</a></div></div>
+<div class="hero">
+<div style="display:flex;flex-direction:column;gap:24px">
+<p class="mono" style="color:#f0a030;letter-spacing:.2em;font-size:15px">// YOUR PERSONAL AI AGENT</p>
+<h1>Meet Krishna. It <em>talks,</em> plans and remembers.</h1>
+<p style="font-size:21px;max-width:520px">A desktop AI for students and builders. Speak to it, share your screen, and let it handle tasks, reminders and research.</p>
+<div style="display:flex;gap:16px;flex-wrap:wrap"><a class="btn b1" href="#setup">GET STARTED</a><a class="btn b2" href="#features">SEE FEATURES</a></div>
+<div class="dots mono"><span><i></i>ENGINE · GEMINI LIVE</span><span><i></i>MIC · LIVE</span></div>
+</div>
+<div class="panel" style="padding:10px"><img class="shot" src="krishna_hud.png" alt="Screenshot of the Krishna AI desktop interface with system gauges, a central animated ring, a communications log and a command box"></div>
+</div>
+</div>
+<section id="features"><div class="wrap">
+<h2>Everything in one console</h2><p style="max-width:560px">Built for real days: classes, projects and placement prep.</p>
+<div class="grid" style="margin-top:56px"><div class="panel"><div class="tag">01<span>VOICE</span></div><p>Talk naturally and hear Krishna answer back. Use the mic, or wake it with a phrase.</p></div><div class="panel"><div class="tag">02<span>MEMORY</span></div><p>Remembers your goals and projects. You can review or delete what it saved.</p></div><div class="panel"><div class="tag">03<span>TASKS</span></div><p>To-dos, timed reminders and routines, so nothing slips during placement prep.</p></div><div class="panel"><div class="tag">04<span>SCREEN</span></div><p>Share your screen or camera and ask what is on it, from an error to a diagram.</p></div><div class="panel"><div class="tag">05<span>SEARCH</span></div><p>Ask about today's news or a fact you need now and get a fresh answer.</p></div><div class="panel"><div class="tag">06<span>CONTROL</span></div><p>Opening apps and acting on your computer asks for your approval first.</p></div></div></div></section>
+<section id="how" style="background:#03111a"><div class="wrap">
+<h2>Online in three steps</h2>
+<div class="grid" style="margin-top:56px"><div class="panel"><div class="tag">1<span>INSTALL</span></div><p>Run the setup once. It installs what your system needs.</p></div><div class="panel"><div class="tag">2<span>ADD KEY</span></div><p>Paste a free Gemini API key on first launch.</p></div><div class="panel"><div class="tag">3<span>TALK</span></div><p>Ask for help with study, code, plans and daily tasks.</p></div></div></div></section>
+<section id="setup"><div class="wrap">
+<h2>Set it up</h2><p style="max-width:560px">Needs Python 3.11 to 3.13, a microphone and a free Gemini API key.</p>
+<div class="panel" style="margin-top:44px"><div class="tag">&gt;<span>TERMINAL</span></div>
+<pre>python -m venv venv
+venv\Scripts\activate
+python setup.py
+python main.py</pre></div>
+<div style="margin-top:32px"><a class="btn b1" href="https://github.com/krishnapawarks24706/krishna-ai">VIEW ON GITHUB</a></div>
+</div></section>
+<footer><div class="wrap"><p>Krishna AI is adapted from Mark 58 by FatihMakes under CC BY-NC 4.0, for non-commercial use.</p></div></footer>
+</div>
+</body>
+</html>
