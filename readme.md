@@ -4,7 +4,7 @@
 
 A voice-first desktop AI assistant with live conversation, an animated HUD, long-term memory, reminders, screen understanding and approval-based computer control.
 
-> Adapted from **Mark 58 — JARVIS** by FatihMakes, used under
+> Adapted from ** JARVIS** by , used under
 > [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (non-commercial use only).
 > See [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE).
 
@@ -40,4 +40,4 @@ On first launch, enter your API key. It is stored locally in `config/api_keys.js
 Plugins live in `plugins/`. Copy `plugins/_template.py`, rename it and fill in `PLUGIN` and `run()`. See `AGENTS.md` for the rules.
 
 ## Credits
-Base project: Mark 58 — JARVIS by FatihMakes (CC BY-NC 4.0). Customised and extended as Krishna AI.
+Base project: Krishna AI.
